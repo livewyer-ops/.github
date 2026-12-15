@@ -12,7 +12,7 @@ Instead, report them privately by one of these methods:
 
 - **GitHub private vulnerability reporting**, from the repository's
   **Security** tab, where it is enabled
-- **Email** to [hello@livewyer.io](mailto:hello@livewyer.io)
+- **Email** to [security@livewyer.com](mailto:security@livewyer.com)
 
 ## What to include
 
