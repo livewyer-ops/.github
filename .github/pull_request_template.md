@@ -14,8 +14,8 @@
 
 ### Checklist
 
-- [x] I have read the `CONTRIBUTING` guidelines
-- [x] My code follows the code style of this project
-- [x] I have tested my changes locally and ensured they work as expected
-- [x] I have updated the documentation accordingly
-- [x] My changes do not introduce any new linting errors or warnings
+- [ ] I have read the `CONTRIBUTING` guidelines
+- [ ] My code follows the code style of this project
+- [ ] I have tested my changes locally and ensured they work as expected
+- [ ] I have updated the documentation accordingly
+- [ ] My changes do not introduce any new linting errors or warnings
